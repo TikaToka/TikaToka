@@ -17,5 +17,6 @@ You can click the Preview link to take a look at your changes.
 
 🔗 Link  
 [![Tistory Badge](https://img.shields.io/badge/Tech%20Blog-555263?style=flat&logoColor=white)](https://slashpage.com/all-about-tika)
+[![Your Citation History](https://img.shields.io/endpoint?url=https%3A%2F%2Fgoogle-scholar-badge.vercel.app%2Fcitations%3Fuser%3D8DtoB2QAAAAJ)](https://scholar.google.com/citations?user=8DtoB2QAAAAJ)
 
 </div>
